@@ -18,7 +18,7 @@ utilisateurs.
 1. ✅ Configuration Docker
 2. ✅ Modélisation ODM
 3. ❌ Dashboard "Green Impact"
-4. ❌ Interaction \
+4. ❌ Interaction
 
 ❌ Partie 4 : Synthèse & Interopérabilité (1h)
 
