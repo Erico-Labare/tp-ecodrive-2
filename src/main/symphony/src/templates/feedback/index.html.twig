@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Dashboard Green Impact{% endblock %}
+
+{% block body %}
+<h1>Dashboard Green Impact</h1>
+
+<p>Total km propres parcourus : {{ totalKmClean }}</p>
+
+<h2>Liste des véhicules :</h2>
+<ul>
+    {% for vehicle in vehicles %}
+        <li>{{ vehicle.brand }} {{ vehicle.model }} - Statut: {{ vehicle.status }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

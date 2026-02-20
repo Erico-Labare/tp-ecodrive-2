@@ -1,0 +1,64 @@
+{
+  "database": "XXXXX",
+  "collections": {
+    "users": {
+      "schema_example": {
+        "_id": {
+          "$oid": "XXXXX"
+        },
+        "name": "XXXXX",
+        "email": "XXXXX",
+        "role": "XXXXX"
+      }
+    },
+    "vehicles": {
+      "schema_example": {
+        "_id": {
+          "$oid": "XXXXX"
+        },
+        "licensePlate": "XXXXX",
+        "brand": "XXXXX",
+        "model": "XXXXX",
+        "owner_id": {
+          "$oid": "XXXXX"
+        },
+        "telemetry": {
+          "batteryLevel": "XXXXX",
+          "mileage": "XXXXX",
+          "lastUpdate": {
+            "$date": "XXXXX"
+          }
+        },
+        "incidents": [
+          {
+            "type": "XXXXX",
+            "description": "XXXXX",
+            "date": {
+              "$date": "XXXXX"
+            },
+            "evidenceFileId": {
+              "$oid": "XXXXX"
+            }
+          }
+        ]
+      }
+    },
+    "fs.files": {
+      "_id": {
+        "$oid": "XXXXX"
+      },
+      "filename": "XXXXX",
+      "length": "XXXXX",
+      "chunkSize": "XXXXX",
+      "uploadDate": "XXXXX",
+      "metadata": "XXXXX"
+    },
+    "fs.chunks": {
+      "_id": {
+        "$oid": "XXXXX"
+      },
+      "file_id": "XXXXX",
+      "data": "XXXXX"
+    }
+  }
+}
